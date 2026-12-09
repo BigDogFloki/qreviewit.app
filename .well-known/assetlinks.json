@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.qreviewit.app",
+    "sha256_cert_fingerprints": [
+      "CA:EE:D5:2B:E6:1C:13:42:02:26:C5:8B:9E:EA:56:76:55:C4:73:61:5C:80:1C:70:AA:9E:9F:D8:87:79:BB:D4"
+    ]
+  }
+}]

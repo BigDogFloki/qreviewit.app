@@ -1,2 +1,4 @@
 title: QReview
 description: Review anything.
+include:
+  - ".well-known"
